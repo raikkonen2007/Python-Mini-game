@@ -1,4 +1,6 @@
 """글꼴과 글자 그리기 도우미."""
+from __future__ import annotations
+
 import pygame
 
 from .config import BLACK

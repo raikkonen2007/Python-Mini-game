@@ -1,5 +1,8 @@
 """창 관리와 메인 루프. 장면(Scene)을 바꿔 가며 화면을 그립니다."""
+from __future__ import annotations
+
 import asyncio
+import sys
 
 import pygame
 
@@ -25,7 +28,9 @@ class App:
     def __init__(self):
         pygame.init()
         pygame.display.set_caption("Python Mini Games")
-        self.window = pygame.display.set_mode(WINDOW_SIZE, pygame.RESIZABLE)
+        # 웹(pygbag)에서는 크기 변경 옵션을 쓰면 화면이 작게 고정되므로 고정 크기로 엽니다
+        flags = 0 if sys.platform == "emscripten" else pygame.RESIZABLE
+        self.window = pygame.display.set_mode(WINDOW_SIZE, flags)
         self.clock = pygame.time.Clock()
         self.sounds = Sounds()
         self.scores = HighScores()

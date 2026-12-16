@@ -3,6 +3,8 @@
 - PC: 사용자 홈 폴더의 .python-mini-game/scores.json
 - 웹(pygbag): 브라우저 localStorage
 """
+from __future__ import annotations
+
 import json
 import sys
 from pathlib import Path

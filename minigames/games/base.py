@@ -1,4 +1,6 @@
 """두 게임이 함께 쓰는 틀: 일시정지, 효과, 게임 종료 처리."""
+from __future__ import annotations
+
 import pygame
 
 from ..app import Scene

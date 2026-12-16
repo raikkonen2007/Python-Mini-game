@@ -1,4 +1,6 @@
 """게임 결과 화면: 점수, 최고 기록, 다시 하기."""
+from __future__ import annotations
+
 import math
 
 import pygame

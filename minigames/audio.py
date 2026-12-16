@@ -1,4 +1,6 @@
 """효과음을 코드로 합성합니다. 별도 사운드 파일이 필요 없습니다."""
+from __future__ import annotations
+
 import math
 import random
 from array import array

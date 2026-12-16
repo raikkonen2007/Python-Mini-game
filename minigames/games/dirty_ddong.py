@@ -1,4 +1,6 @@
 """Dirty DDong — 하늘에서 떨어지는 똥을 피하는 게임."""
+from __future__ import annotations
+
 import random
 
 import pygame

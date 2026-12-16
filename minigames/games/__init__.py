@@ -1,3 +1,5 @@
+from __future__ import annotations
+
 from .balloon_pang import BalloonPang
 from .dirty_ddong import DirtyDdong
 

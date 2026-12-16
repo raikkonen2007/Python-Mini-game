@@ -1,4 +1,6 @@
 """화면 흔들림, 파티클, 떠오르는 글자 같은 연출 효과."""
+from __future__ import annotations
+
 import math
 import random
 

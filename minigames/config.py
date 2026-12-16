@@ -1,4 +1,6 @@
 """경로, 화면, 난이도 같은 공통 설정."""
+from __future__ import annotations
+
 from dataclasses import dataclass
 from pathlib import Path
 

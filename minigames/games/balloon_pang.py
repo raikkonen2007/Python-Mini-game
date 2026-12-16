@@ -1,4 +1,6 @@
 """Balloon Pang — 튀어 다니는 풍선을 쏴서 쪼개는 게임."""
+from __future__ import annotations
+
 import random
 
 import pygame

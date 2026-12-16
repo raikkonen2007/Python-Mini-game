@@ -1,4 +1,6 @@
 """시작 메뉴: 게임과 난이도를 고르고 시작합니다."""
+from __future__ import annotations
+
 import math
 import sys
 
