@@ -43,7 +43,7 @@ class Sounds:
             if not pygame.mixer.get_init():
                 pygame.mixer.init(SAMPLE_RATE, -16, 1, 512)
             _, _, channels = pygame.mixer.get_init()
-        except pygame.error:
+        except Exception:   # 오디오 장치가 없거나 브라우저에서 막힌 경우
             return
 
         recipes = {
@@ -67,7 +67,10 @@ class Sounds:
                 for s in pcm:
                     stereo.extend((s, s))
                 pcm = stereo
-            self.bank[name] = pygame.mixer.Sound(buffer=pcm.tobytes())
+            try:
+                self.bank[name] = pygame.mixer.Sound(buffer=pcm.tobytes())
+            except Exception:
+                pass   # 소리를 만들 수 없는 환경이면 그 소리만 빼고 게임은 계속
 
     def play(self, name: str):
         if self.enabled and name in self.bank:

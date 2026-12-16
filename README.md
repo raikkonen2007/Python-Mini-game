@@ -3,6 +3,7 @@
 <p align="center">Python과 Pygame으로 만든 심심풀이 미니게임 모음<br><i>똥 피하기와 풍선 터트리기를 메뉴 하나로 즐길 수 있습니다.</i></p>
 
 <p align="center">
+  <a href="https://raikkonen2007.github.io/Python-Mini-game/"><img src="https://img.shields.io/badge/Play-in%20browser-ff7043?style=flat&logo=googlechrome&logoColor=white" alt="Play in browser"/></a>
   <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat&logo=python&logoColor=white" alt="Python 3.10+"/>
   <img src="https://img.shields.io/badge/pygame--ce-2.4%2B-4CAF50?style=flat" alt="pygame-ce"/>
   <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey?style=flat" alt="Platform"/>
@@ -16,6 +17,7 @@
 
 - [게임 소개](#게임-소개)
 - [주요 기능](#주요-기능)
+- [웹에서 플레이](#웹에서-플레이)
 - [설치 및 실행](#설치-및-실행)
 - [조작법](#조작법)
 - [난이도](#난이도)
@@ -52,6 +54,14 @@
 - **픽셀 단위 충돌 판정**: 이미지의 투명한 여백에는 부딪히지 않음
 
 <p align="center"><img src="docs/result.png" width="480" alt="결과 화면"/></p>
+
+## 웹에서 플레이
+
+설치 없이 브라우저에서 바로 할 수 있습니다: **[raikkonen2007.github.io/Python-Mini-game](https://raikkonen2007.github.io/Python-Mini-game/)**
+
+- 처음 열면 파이썬 런타임을 받느라 몇 초 걸립니다. 화면을 한 번 클릭하면 시작해요 (브라우저가 소리를 내려면 클릭이 필요합니다).
+- 최고 점수는 브라우저에 저장됩니다.
+- `main`에 push하면 GitHub Actions가 [pygbag](https://github.com/pygame-web/pygbag)으로 웹 버전을 다시 빌드해서 올립니다.
 
 ## 설치 및 실행
 
@@ -105,4 +115,5 @@ minigames/
 └─ games/               Dirty DDong, Balloon Pang
 assets/                 게임 이미지
 docs/                   README 스크린샷
+.github/workflows/      웹 버전 자동 빌드·배포
 ```
